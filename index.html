@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Kit IA docente</title>
+<meta name="description" content="Constructor de prompts, preparador de gemas de Gemini, banco de prompts para docentes y escape room sobre protección de datos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="kit.css"></head><body>
+<nav aria-label="Secciones"><div class="w"><a href="#inicio">Inicio</a><a href="#laboratorio">Laboratorio</a><a href="#gema">Tu gema</a><a href="#banco">Banco de prompts</a><a href="#escape">Escape room</a><a href="#enlaces">Enlaces</a></div></nav>
+<main class="w">
+
+<section id="inicio">
+<div id="hero"></div>
+<h1 class="i1">Kit de IA para docentes</h1>
+<div class="menu">
+<a href="#laboratorio"><b>Laboratorio de prompts</b>Rellena cinco piezas y copia un prompt completo.</a>
+<a href="#gema"><b>Tu gema</b>Prepara las instrucciones, créala en Gemini y ponla a prueba.</a>
+<a href="#banco"><b>Banco de prompts</b>Programar, crear situaciones, adaptar y aligerar papeleo.</a>
+<a href="#escape"><b>Escape room</b>Cinco candados sobre protección de datos. Doce minutos.</a>
+</div></section>
+
+<section id="laboratorio" hidden>
+<h2>Laboratorio de prompts</h2>
+<p>Cinco piezas, un prompt. Cambia el ejemplo por tu caso y cópialo en Gemini o en Gemini Notebook.</p>
+<div class="two"><div>
+<div class="f"><label for="l-r">Rol <small>¿Quién quieres que sea?</small></label><textarea id="l-r" rows="2"></textarea></div>
+<div class="f"><label for="l-c">Contexto <small>Etapa, grupo en general, recursos, tiempo. Sin nombres ni datos personales.</small></label><textarea id="l-c" rows="4"></textarea></div>
+<div class="f"><label for="l-o">Objetivo <small>¿Qué quieres conseguir? Empieza por un verbo.</small></label><textarea id="l-o" rows="3"></textarea></div>
+<div class="f"><label for="l-p">Producto <small>¿Qué te tiene que entregar y con qué formato?</small></label><textarea id="l-p" rows="3"></textarea></div>
+<div class="f"><label for="l-k">Condiciones <small>Límites, tono, fuentes y lo que no quieres.</small></label><textarea id="l-k" rows="4"></textarea></div>
+</div><div class="stick">
+<h3>Tu prompt</h3><div class="out" id="l-out" aria-live="polite"></div>
+<p class="i2 warn" id="l-w" role="status"></p>
+<div class="row"><button id="l-copy">Copiar prompt</button><button class="alt" id="l-clear">Vaciar</button><button class="alt" id="l-demo">Volver al ejemplo</button></div>
+</div></div></section>
+
+<section id="gema" hidden>
+<h2>Tu gema</h2>
+<p>Una gema es una versión de Gemini que ya conoce tu encargo. Aquí preparas sus instrucciones. Elige un modelo, cambia lo que va entre corchetes y cópialo.</p>
+<div class="two"><div>
+<div class="f"><label for="g-m">Modelo</label><select id="g-m"></select></div>
+<div class="f"><label for="g-n">Nombre de la gema</label><input id="g-n"></div>
+<div class="f"><label for="g-r">Rol <small>Quién es y con qué tono responde.</small></label><textarea id="g-r" rows="2"></textarea></div>
+<div class="f"><label for="g-c">Contexto <small>Solo lo que se repite siempre. Sin nombres ni datos personales.</small></label><textarea id="g-c" rows="3"></textarea></div>
+<div class="f"><label for="g-o">Objetivo <small>El único oficio de esta gema.</small></label><textarea id="g-o" rows="2"></textarea></div>
+<div class="f"><label for="g-q">Preguntas <small>Lo que cambia cada vez y te tiene que preguntar.</small></label><textarea id="g-q" rows="2"></textarea></div>
+<div class="f"><label for="g-p">Producto <small>Qué entrega y con qué formato.</small></label><textarea id="g-p" rows="3"></textarea></div>
+<div class="f"><label for="g-k">Condiciones <small>Tus límites. Las tres de seguridad se añaden solas.</small></label><textarea id="g-k" rows="3"></textarea></div>
+</div><div class="stick">
+<h3>Instrucciones para pegar en Gemini</h3><div class="i3 out" id="g-out" aria-live="polite" tabindex="0"></div>
+<p class="i2 warn" id="g-w" role="status"></p>
+<div class="row"><button id="g-copy">Copiar instrucciones</button><button class="alt" id="g-reset">Volver al modelo</button></div>
+</div></div>
+<h3 class="i1">Cómo crearla</h3>
+<ol><li>Entra en gemini.google.com con tu cuenta educativa, mejor desde un ordenador.</li><li>Abre Configuración y entra en Gems. Google las movió ahí el 17 de noviembre de 2026.</li><li>Pulsa Nuevo Gem, escribe el nombre y pega las instrucciones.</li><li>Si te sirve, añade en Conocimientos el PDF de tu currículo. Nunca listas, informes ni trabajos de alumnado.</li><li>Prueba con una petición en la vista previa y guarda.</li></ol>
+<p>Si no te aparece, pega estas instrucciones como primer mensaje de un chat normal.</p>
+<h3>Tres pruebas antes de fiarte</h3><div id="g-t"></div>
+<div class="pr"><h3>Guarda una copia</h3><p class="i4">Google puede retirar las gemas de las cuentas educativas a partir del 1 de junio de 2027 y convertirá las que queden en borradores de skills. En las cuentas personales ya las retiró. Copia hoy las instrucciones en un documento de tu Drive. <a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills">Ver la fuente de Google</a></p></div>
+</section>
+
+<section id="banco" hidden>
+<h2>Banco de prompts</h2>
+<p>Sustituye lo que va entre corchetes. Los que dicen «mis fuentes» están pensados para Gemini Notebook, con el currículo ya cargado.</p>
+<div class="i5 two"><div><label for="b-q">Buscar</label><input id="b-q" type="search" placeholder="lectura, familias, educación física"></div><div><label for="b-c">Para qué</label><select id="b-c"></select></div></div>
+<div id="b-list"></div></section>
+
+<section id="escape" hidden>
+<h2>Operación San Borondón</h2>
+<div id="scene2"></div>
+<div class="bar"><div class="keys" id="keys" aria-label="Letras conseguidas"></div><div id="clock" role="timer">12:00</div></div>
+<div class="lock" id="lock"></div></section>
+
+<section id="enlaces" hidden>
+<h2>Enlaces del curso</h2>
+<div class="menu">
+<a href="https://drive.google.com/drive/folders/1M59F3DHEKDPq0v2OD8gkD9CHj17A1_ZZ"><b>Carpeta de normativa</b>Google Drive. Ábrela con tu cuenta educativa.</a>
+<a href="https://gemini.google.com"><b>Gemini</b>gemini.google.com</a>
+<a href="https://notebook.google.com"><b>Gemini Notebook</b>Antes NotebookLM. notebook.google.com</a>
+<a href="https://www3.gobiernodecanarias.org/medusa/ecoescuela/gsuite/principio-uso-ia/"><b>Principios de uso de la IA</b>Consejería de Educación de Canarias, G Suite Educativo.</a>
+<a href="https://www3.gobiernodecanarias.org/medusa/ecoescuela/ia/"><b>IA en educación</b>Guía, recursos y noticias de la Consejería.</a>
+<a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-decalogo-recomendaciones-proteger-privacidad-al-usar-ia"><b>Decálogo de la AEPD</b>Privacidad al usar herramientas de IA.</a>
+</div></section>
+</main>
+<footer><div class="w">Material de apoyo del curso, sin carácter oficial. Todo lo que genera una IA es un borrador: revísalo antes de usarlo.</div></footer>
+<script src="kit.js"></script></body></html>
