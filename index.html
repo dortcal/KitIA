@@ -12,7 +12,7 @@
 <h1 class="i1">Kit de IA para docentes</h1>
 <div class="menu">
 <a href="#laboratorio"><b>Laboratorio de prompts</b>Rellena cinco piezas y copia un prompt completo.</a>
-<a href="#gema"><b>Tu gema</b>Prepara las instrucciones, créala en Gemini y ponla a prueba.</a>
+<a href="#gema"><b>Tu gema</b>Crea tu compañero docente en Gemini y pregúntale lo que necesites.</a>
 <a href="#banco"><b>Banco de prompts</b>Programar, crear situaciones, adaptar y aligerar papeleo.</a>
 <a href="#escape"><b>Escape room</b>Cinco candados sobre protección de datos. Doce minutos.</a>
 </div>
@@ -36,13 +36,13 @@
 
 <section id="gema" hidden>
 <h2>Tu gema</h2>
-<p>Una gema es una versión de Gemini que ya conoce tu encargo. Aquí preparas sus instrucciones. Elige un modelo, cambia lo que va entre corchetes y cópialo.</p>
+<p>Una gema es una versión de Gemini que ya conoce tu encargo. Aquí preparas sus instrucciones. Empieza por «Compañero docente», que te ayuda con todo tu trabajo, o elige un modelo para una sola tarea. Cambia lo que va entre corchetes y cópialo.</p>
 <div class="two"><div>
 <div class="f"><label for="g-m">Modelo</label><select id="g-m"></select></div>
 <div class="f"><label for="g-n">Nombre de la gema</label><input id="g-n"></div>
 <div class="f"><label for="g-r">Rol <small>Quién es y con qué tono responde.</small></label><textarea id="g-r" rows="2"></textarea></div>
 <div class="f"><label for="g-c">Contexto <small>Solo lo que se repite siempre. Sin nombres ni datos personales.</small></label><textarea id="g-c" rows="3"></textarea></div>
-<div class="f"><label for="g-o">Objetivo <small>El único oficio de esta gema.</small></label><textarea id="g-o" rows="2"></textarea></div>
+<div class="f"><label for="g-o">Objetivo <small>En qué te tiene que ayudar.</small></label><textarea id="g-o" rows="2"></textarea></div>
 <div class="f"><label for="g-q">Preguntas <small>Lo que cambia cada vez y te tiene que preguntar.</small></label><textarea id="g-q" rows="2"></textarea></div>
 <div class="f"><label for="g-p">Producto <small>Qué entrega y con qué formato.</small></label><textarea id="g-p" rows="3"></textarea></div>
 <div class="f"><label for="g-k">Condiciones <small>Tus límites. Las tres de seguridad se añaden solas.</small></label><textarea id="g-k" rows="3"></textarea></div>
@@ -52,9 +52,10 @@
 <div class="row"><button id="g-copy">Copiar instrucciones</button><button class="alt" id="g-reset">Volver al modelo</button></div>
 </div></div>
 <h3 class="i1">Cómo crearla</h3>
-<ol><li>Entra en gemini.google.com con tu cuenta educativa, mejor desde un ordenador.</li><li>Abre Configuración y entra en Gems. Google las movió ahí el 17 de noviembre de 2026.</li><li>Pulsa Nuevo Gem, escribe el nombre y pega las instrucciones.</li><li>Si te sirve, añade en Conocimientos el PDF de tu currículo. Nunca listas, informes ni trabajos de alumnado.</li><li>Prueba con una petición en la vista previa y guarda.</li></ol>
+<ol><li>Entra en gemini.google.com con tu cuenta educativa, mejor desde un ordenador.</li><li>Abre Configuración y entra en Gems. Google las movió ahí el 17 de noviembre de 2026.</li><li>Pulsa Nuevo Gem, escribe el nombre y pega las instrucciones.</li><li>En Conocimientos, pulsa + y añade tu cuaderno de Gemini Notebook con la normativa, o el PDF de tu currículo. Nunca listas, informes ni trabajos de alumnado.</li><li>Prueba con una petición en la vista previa y guarda.</li></ol>
 <p>Si no te aparece, pega estas instrucciones como primer mensaje de un chat normal.</p>
-<h3>Tres pruebas antes de fiarte</h3><div id="g-t"></div>
+<div id="g-s"></div>
+<h3 class="i1">Tres pruebas antes de fiarte</h3><div id="g-t"></div>
 <div class="pr"><h3>Guarda una copia</h3><p class="i4">Google puede retirar las gemas de las cuentas educativas a partir del 1 de junio de 2027 y convertirá las que queden en borradores de skills. En las cuentas personales ya las retiró. Copia hoy las instrucciones en un documento de tu Drive. <a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills">Ver la fuente de Google</a></p></div>
 </section>
 
